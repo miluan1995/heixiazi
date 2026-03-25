@@ -1,0 +1,29 @@
+{
+  "current_round": 1,
+  "phase": "task_ready",
+  "oracle_req_id": "1347",
+  "candidate_tasks": [
+    {
+      "task_text": "用一条推文证明 Satoshi Nakamoto 其实是一只熊🐻，至少列出3个'铁证'，越离谱越好。Convince me that Satoshi is a bear. GO!",
+      "judging_criteria": "必须包含至少3个荒谬但有一丝'逻辑'的论据，要有趣且有创意，纯灌水不算"
+    },
+    {
+      "task_text": "编一个阴谋论：BNB Chain 其实是外星人用来收集地球人数据的工具🛸 要求：有时间线、有'内部人士透露'，要一本正经地胡说八道",
+      "judging_criteria": "必须包含虚构时间线和假引用源，语气要像真的阴谋论帖子，搞笑程度和一本正经程度都要到位"
+    },
+    {
+      "task_text": "黑瞎子我怀疑所有 meme coin 其实是同一个人发的💀 请你用'连线分析法'在一条推文里把至少3个 meme coin 串成一个惊天阴谋，附上你的破案emoji地图",
+      "judging_criteria": "必须提到至少3个真实meme coin名字，用emoji或符号画出'关系图'，逻辑越扯但越自洽越高分"
+    },
+    {
+      "task_text": "发一条推文揭露：crypto KOL 们其实都是同一个AI的不同分身账号🤖 给出你的'证据链'，要让人看完忍不住说 '卧槽好像真的是这样'",
+      "judging_criteria": "需要列出至少2个看似合理的'巧合'作为证据，不能点名攻击真人，要搞笑不要恶毒，能让人会心一笑"
+    }
+  ],
+  "selected_task_index": 0,
+  "tweet_id": null,
+  "submissions": [],
+  "winner": null,
+  "prize_bnb": 0.01,
+  "category": "conspiracy_theory"
+}
