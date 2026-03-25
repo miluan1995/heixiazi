@@ -42,6 +42,15 @@ PRIZE_LARGE = 0.01    # ~$6.5
 ENV = {**os.environ, "ALL_PROXY": "socks5://127.0.0.1:1080", "HTTPS_PROXY": "", "HTTP_PROXY": ""}
 ENV_LOCAL = {**os.environ, "ALL_PROXY": "", "HTTPS_PROXY": "", "HTTP_PROXY": ""}
 
+def _get_api_key():
+    """Read API key from openclaw config."""
+    try:
+        import json as _j
+        d = _j.load(open(os.path.expanduser("~/.openclaw/openclaw.json")))
+        return d.get("models", {}).get("providers", {}).get("vllm", {}).get("apiKey", "")
+    except:
+        return ""
+
 # ── State Management ───────────────────────────────────────────────
 def load_json(path, default=None):
     if path.exists():
@@ -104,7 +113,7 @@ def llm_call(prompt, model=None, max_tokens=500):
         ["curl", "-s", "--noproxy", "*", "-X", "POST",
          f"{LLM_URL}/chat/completions",
          "-H", "Content-Type: application/json",
-         "-H", "Authorization: Bearer sk-placeholder",
+         "-H", f"Authorization: Bearer {_get_api_key()}",
          "-d", json.dumps(payload)],
         capture_output=True, text=True, env=ENV_LOCAL, timeout=60
     )
